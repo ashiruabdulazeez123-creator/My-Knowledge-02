@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MY KNOWLEDGE: learn, play quizzes, practise Nigerian exams and discover amazing facts.">
+  <title>Facts & Quotes | MY KNOWLEDGE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <script>try{if(sessionStorage.getItem("mk_splash"))document.documentElement.classList.add("no-splash")}catch(e){}</script>
+</head>
+<body data-page="facts">
+  <div id="splash" aria-hidden="true"><div class="splash-inner"><img class="splash-logo" src="assets/logo.svg" alt=""><div class="splash-name">MY <b>KNOWLEDGE</b></div><div class="splash-tag">Learn. Play. Discover. Repeat.</div><div class="splash-bar"><i></i></div><div class="splash-hello" id="splashHello"></div></div></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MY KNOWLEDGE home"><img class="brand-img" src="assets/logo.svg" alt=""><span>MY <b>KNOWLEDGE</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav"><a href="index.html" class="nav-link">Home</a><a href="learn.html" class="nav-link">Learn</a><a href="quiz.html" class="nav-link">Solo Quiz</a><a href="arena.html" class="nav-link">Group Arena</a><a href="war.html" class="nav-link">⚔️ Knowledge War</a></nav>
+  </header>
+  <main class="page-main">
+<div class="subnav"><a class="active" href="facts.html">✦ Fun Facts</a><a class="" href="quotes.html">❝ Educational Quotes</a></div>
+<section class="section facts-section" id="facts">
+      <div class="section-heading"><div><div class="eyebrow">04 / THE FUN FACT VAULT</div><h2>Wait… <span>really?</span></h2><p>Little facts. Big “I didn’t know that!” energy.</p></div><button class="btn btn-ghost" id="surpriseFact">Surprise me ✦</button></div>
+      <div class="fact-of-day"><div class="fact-label">✦ FACT OF THE MOMENT</div><div class="fact-main" id="featuredFact"><span class="fact-category">SCIENCE</span><h3>Space is full of surprises.</h3><p>Choose a category to uncover a fact worth sharing.</p><div class="fact-actions"><button id="saveFact" class="small-action">♡ Save fact</button><button id="shareFact" class="small-action">↗ Share</button><button id="factToQuiz" class="small-action">Turn into quiz →</button></div></div><div class="fact-art"><div class="planet planet-one"></div><div class="planet planet-two"></div><div class="planet-ring"></div><span>✦</span></div></div>
+      <div class="fact-tabs" role="tablist" aria-label="Fun fact categories"><button class="fact-tab active" data-category="All">All facts <span>✦</span></button><button class="fact-tab" data-category="Science">🔬 Science</button><button class="fact-tab" data-category="Social & History">🏛️ Social & History</button><button class="fact-tab" data-category="Nature & Animals">🐾 Nature & Animals</button><button class="fact-tab" data-category="Inventions">💡 Inventions</button></div>
+      <div class="facts-meta"><span id="factCount"></span></div>
+      <div class="facts-grid" id="factsGrid"></div>
+      <div class="saved-row"><span>♡ <b>Saved facts</b></span><span id="savedCount">0 saved</span><button class="text-button" id="showSaved">View saved →</button></div>
+    </section>
+  
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><img class="brand-img" src="assets/logo.svg" alt=""><span>MY <b>KNOWLEDGE</b></span></a><p>Learn. Play. Discover. Repeat.</p><div><a href="learn.html">Learn</a><a href="quiz.html">Solo Quiz</a><a href="arena.html">Group Arena</a><a href="war.html">Knowledge War</a><a href="exam.html">Exam Practice</a><a href="facts.html">Facts</a><a href="quotes.html">Quotes</a><a href="progress.html">My Progress</a><a href="login.html">Sign in</a><a href="admin.html">Admin</a></div><small>© <span id="year"></span> MY KNOWLEDGE. Built for curious minds.</small></footer>
+  <div class="modal-backdrop hidden" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Close">✕</button><div id="modalContent"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/data.js"></script>
+  <script src="js/curriculum.js"></script>
+  <script src="js/exams.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/motivate.js"></script>
+  <script src="js/war-config.js"></script>
+  <script src="js/warnet.js"></script>
+  <script src="js/notify.js"></script>
+</body>
+</html>

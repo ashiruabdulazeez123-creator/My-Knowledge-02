@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MY KNOWLEDGE: learn, play quizzes, practise Nigerian exams and discover amazing facts.">
+  <title>Solo Quiz | MY KNOWLEDGE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <script>try{if(sessionStorage.getItem("mk_splash"))document.documentElement.classList.add("no-splash")}catch(e){}</script>
+</head>
+<body data-page="quiz">
+  <div id="splash" aria-hidden="true"><div class="splash-inner"><img class="splash-logo" src="assets/logo.svg" alt=""><div class="splash-name">MY <b>KNOWLEDGE</b></div><div class="splash-tag">Learn. Play. Discover. Repeat.</div><div class="splash-bar"><i></i></div><div class="splash-hello" id="splashHello"></div></div></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MY KNOWLEDGE home"><img class="brand-img" src="assets/logo.svg" alt=""><span>MY <b>KNOWLEDGE</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav"><a href="index.html" class="nav-link">Home</a><a href="learn.html" class="nav-link">Learn</a><a href="quiz.html" class="nav-link active" aria-current="page">Solo Quiz</a><a href="arena.html" class="nav-link">Group Arena</a><a href="war.html" class="nav-link">⚔️ Knowledge War</a></nav>
+  </header>
+  <main class="page-main">
+<section class="section quiz-section" id="solo">
+      <div class="section-heading"><div><div class="eyebrow">SOLO MODE</div><h2>Challenge <span>yourself.</span></h2><p>Great for studying at home. Choose, then start. You get instant feedback after every answer.</p></div></div>
+      <div class="solo-layout">
+        <div class="quiz-promo"><div class="promo-orb">?</div><div class="eyebrow">YOUR PERSONAL CHALLENGE</div><h3>One brain.<br>Many possibilities.</h3><p>Questions and answers are shuffled every time, so no two attempts feel the same.</p><div class="promo-limits"><b>Question limits</b><span>Kindergarten <i>10</i></span><span>Elementary <i>50</i></span><span>Middle <i>60</i></span><span>High <i>100</i></span><span>Advanced <i>100</i></span></div></div>
+        <form novalidate class="setup-card" id="soloSetup">
+          <h3>Set up your quiz</h3><p class="muted">Choose, then press start.</p>
+          <input type="hidden" id="soloLevel" value="High School"><input type="hidden" id="soloSubject" value="Science">
+          <div class="step-label"><span>1</span> Education level</div>
+          <div class="chip-group" data-target="soloLevel"><button type="button" class="chip" data-value="Kindergarten"><span>🌱</span>Kindergarten</button><button type="button" class="chip" data-value="Elementary School"><span>🧩</span>Elementary</button><button type="button" class="chip" data-value="Middle School"><span>🔭</span>Middle</button><button type="button" class="chip" data-value="High School"><span>🚀</span>High</button><button type="button" class="chip" data-value="Advanced / General Knowledge"><span>🌐</span>Advanced</button></div>
+          <div id="subjectStep"><div class="step-label"><span>2</span> Subject</div>
+          <div class="chip-group" id="subjChips" data-target="soloSubject"></div></div>
+          <div class="step-label"><span>3</span> Number of questions</div>
+          <div class="count-row"><input type="range" id="soloRange" min="1" max="10" value="5" aria-label="Number of questions"><input type="number" id="soloCount" min="1" max="10" value="5" aria-label="Number of questions"><button type="button" class="chip mini" data-set="5">5</button><button type="button" class="chip mini" data-set="10">10</button><button type="button" class="chip mini" id="maxBtn" data-set="max">Max</button></div>
+          <div class="avail" id="soloAvail"></div>
+          <button class="btn btn-primary btn-full" type="submit">Start Solo Quiz →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><img class="brand-img" src="assets/logo.svg" alt=""><span>MY <b>KNOWLEDGE</b></span></a><p>Learn. Play. Discover. Repeat.</p><div><a href="learn.html">Learn</a><a href="quiz.html">Solo Quiz</a><a href="arena.html">Group Arena</a><a href="war.html">Knowledge War</a><a href="exam.html">Exam Practice</a><a href="facts.html">Facts</a><a href="quotes.html">Quotes</a><a href="progress.html">My Progress</a><a href="login.html">Sign in</a><a href="admin.html">Admin</a></div><small>© <span id="year"></span> MY KNOWLEDGE. Built for curious minds.</small></footer>
+  <div class="modal-backdrop hidden" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Close">✕</button><div id="modalContent"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/data.js"></script>
+  <script src="js/curriculum.js"></script>
+  <script src="js/exams.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/motivate.js"></script>
+  <script src="js/war-config.js"></script>
+  <script src="js/warnet.js"></script>
+  <script src="js/livequiz.js"></script>
+  <script src="js/notify.js"></script>
+</body>
+</html>
